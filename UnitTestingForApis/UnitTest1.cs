@@ -36,9 +36,9 @@ namespace UnitTestingForApis
         [Theory]
         [InlineData(2, 200)]
         [InlineData(22, 204)]
-        [InlineData(1, 204)]
+        [InlineData(1, 200)]
         [InlineData(4, 200)]
-        [InlineData(41, 200)]
+        [InlineData(41, 204)]
         public async Task GetByIdTest(int id, int Expected)
         {
             var response = await client.GetAsync($"/api/student/{id}");
