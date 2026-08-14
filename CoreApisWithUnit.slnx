@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CoreApisWithUnit/CoreApisWithUnit.csproj" />
+  <Project Path="UnitTestingForApis/UnitTestingForApis.csproj" />
+</Solution>
