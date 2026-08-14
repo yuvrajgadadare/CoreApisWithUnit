@@ -33,18 +33,18 @@ namespace UnitTestingForApis
         //    //Assert.Equal("OK", response.StatusCode.ToString());
         //    Assert.Equal(200, (int)response.StatusCode);
         //}
-        //[Theory]
-        //[InlineData(2,200)]
-        //[InlineData(22,204)]
-        //[InlineData(1,200)]
-        //[InlineData(4,200)]
-        //[InlineData(41,204)]
-        //public async Task GetByIdTest(int id, int Expected)
-        //{
-        //    var response = await client.GetAsync($"/api/student/{id}");
-        //    //Assert.Equal("OK", response.StatusCode.ToString());
-        //    Assert.Equal(Expected, (int)response.StatusCode);
-        //}
+        [Theory]
+        [InlineData(2, 200)]
+        [InlineData(22, 204)]
+        [InlineData(1, 200)]
+        [InlineData(4, 200)]
+        [InlineData(41, 204)]
+        public async Task GetByIdTest(int id, int Expected)
+        {
+            var response = await client.GetAsync($"/api/student/{id}");
+            //Assert.Equal("OK", response.StatusCode.ToString());
+            Assert.Equal(Expected, (int)response.StatusCode);
+        }
 
 
         [Fact]
